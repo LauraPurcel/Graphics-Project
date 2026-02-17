@@ -1,0 +1,15 @@
+.vs/
+x64/
+Debug/
+Release/
+objects/
+
+*.exe
+*.pdb
+*.ilk
+*.log
+
+*.vcxproj.user
+
+Thumbs.db
+.DS_Store
