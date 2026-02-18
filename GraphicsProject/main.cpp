@@ -319,9 +319,6 @@ void initOpenGLState()
 }
 
 void initObjects() {
-	//ground.LoadModel("objects/ground/ground.obj");
-	//lightCube.LoadModel("objects/cube/cube.obj");
-	//screenQuad.LoadModel("objects/quad/quad.obj");
 	felinar.LoadModel("objects/Felinar/felinar.obj");
 	elice_moara.LoadModel("objects/Moara_de_vant/elice_moara_de_vant.obj");
 	moara_de_vant.LoadModel("objects/Moara_de_vant/moara_de_vant_stalp.obj");
